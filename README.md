@@ -6,10 +6,10 @@ Research software from the [ULB Machine Learning Group](https://mlg.ulb.ac.be/) 
 
 | Project | What you can do |
 | --- | --- |
-| [marlcoop](https://github.com/ULB-MLG/marlcoop) | Analyse trajectories with temporal cooperation graphs, certify cooperation requirements within a time horizon and generate pools of tasks. Includes Rust and Python interfaces. |
-| [marl-escape](https://github.com/ULB-MLG/marl-escape) | Build and replay cooperative grid puzzles where agents hold buttons to let others pass through doors. Implements the MARLEnv interface and supplies the task encoding for marlcoop. |
+| [marlcoop](https://github.com/ulb-mlg/marlcoop) | Analyse trajectories with temporal cooperation graphs, certify cooperation requirements within a time horizon and generate pools of tasks. Includes Rust and Python interfaces. |
+| [marl-escape](https://github.com/ulb-mlg/marl-escape) | Build and replay cooperative grid puzzles where agents hold buttons to let others pass through doors. Implements the MARLEnv interface and supplies the task encoding for marlcoop. |
 
-[Browse MARL repositories](https://github.com/orgs/ULB-MLG/repositories?q=topic%3Amarl) · [Research team](https://github.com/orgs/ULB-MLG/teams/multi-agent-reinforcement-learning)
+[Browse MARL repositories](https://github.com/orgs/ulb-mlg/repositories?q=topic%3Amarl) · [Research team](https://github.com/orgs/ulb-mlg/teams/multi-agent-reinforcement-learning)
 
 ## Try a two-room puzzle
 
@@ -18,8 +18,8 @@ Both agents start on the same side of a door. One holds a button while the other
 Install [uv](https://docs.astral.sh/uv/), a Rust toolchain supporting edition 2024 and a C++ compiler. Clone the two repositories side by side so that uv can resolve the local marlcoop dependency. The commands below assume GitHub SSH access.
 
 ```sh
-git clone git@github.com:ULB-MLG/marlcoop.git
-git clone git@github.com:ULB-MLG/marl-escape.git
+git clone git@github.com:ulb-mlg/marlcoop.git
+git clone git@github.com:ulb-mlg/marl-escape.git
 cd marl-escape
 uv sync --locked
 uv run python examples/replay.py escape.html
