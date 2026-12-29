@@ -8,6 +8,7 @@ Research software from the [ULB Machine Learning Group](https://mlg.ulb.ac.be/) 
 | --- | --- |
 | [marlcoop](https://github.com/ulb-mlg/marlcoop) | Analyse trajectories with temporal cooperation graphs, certify cooperation requirements within a time horizon and generate pools of tasks. Includes Rust and Python interfaces. |
 | [marl-escape](https://github.com/ulb-mlg/marl-escape) | Build and replay cooperative grid puzzles where agents hold buttons to let others pass through doors. Implements the MARLEnv interface and supplies the task encoding for marlcoop. |
+| [Overcooked](https://github.com/ulb-mlg/overcooked) | Study how agents coordinate to prepare and deliver meals in a shared kitchen. |
 
 [Browse MARL repositories](https://github.com/orgs/ulb-mlg/repositories?q=topic%3Amarl) · [Research team](https://github.com/orgs/ulb-mlg/teams/multi-agent-reinforcement-learning)
 
@@ -44,6 +45,5 @@ The solver finds a successful plan and rules out any successful plan without rec
 
 - [multi-agent-rlenv](https://github.com/yamoling/multi-agent-rlenv) defines the common Python environment interface.
 - [Laser Learning Environment](https://github.com/yamoling/lle) is a gridworld where agents can shield one another from lasers.
-- [Overcooked](https://github.com/yamoling/overcooked) is a cooperative cooking environment.
 
 For implementation questions or bug reports, open an issue in the relevant project.
